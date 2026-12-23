@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071d33">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Master Lecture">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%23071d33%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-size=%2238%22 fill=%22%23dfad5b%22 font-family=%22serif%22>M</text></svg>">
+  <title>Master Lecture — HSC English</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="Master Lecture হোম">
+        <span class="brand-mark">M</span>
+        <span><strong>Master</strong> <em>Lecture</em></span>
+      </a>
+      <nav class="nav-links" aria-label="প্রধান নেভিগেশন">
+        <a class="active" href="#courses">কোর্স</a>
+        <a href="#resources">রিসোর্স</a>
+        <a href="#live">লাইভ ক্লাস</a>
+        <a href="#results">সাফল্য</a>
+      </nav>
+      <button class="profile" type="button" aria-label="প্রোফাইল"><span>TA</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">HSC • ২০২৬ ব্যাচ</span>
+          <h1>ইংরেজিকে জয় করুন,<br><span>ভয়কে নয়।</span></h1>
+          <p>Structured lesson, daily practice ও exam strategy—একসাথে এখনই শুরু করুন আপনার প্রস্তুতি।</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#courses">ক্লাস শুরু করুন <span>→</span></a>
+            <button class="btn btn-ghost" id="openDemo" type="button"><b>▶</b> ডেমো দেখুন</button>
+          </div>
+        </div>
+
+        <div class="study-card" aria-label="আজকের পড়াশোনার সারাংশ">
+          <div class="card-top">
+            <div>
+              <small>আজকের লক্ষ্য</small>
+              <h2>Continue Learning</h2>
+            </div>
+            <div class="ring"><span>72%</span></div>
+          </div>
+          <div class="lesson-feature">
+            <span class="lesson-number">২য়</span>
+            <div>
+              <small>ইংরেজি দ্বিতীয় পত্র</small>
+              <strong>Right Forms of Verbs</strong>
+            </div>
+            <button type="button" class="play" aria-label="লেকচার চালু করুন">▶</button>
+          </div>
+          <div class="progress-row">
+            <div>
+              <small>Weekly progress</small>
+              <strong>৪টি ক্লাস সম্পন্ন</strong>
+            </div>
+            <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="courses" id="courses">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">আপনার প্রস্তুতি</span>
+            <h2>কোর্স নির্বাচন করুন</h2>
+          </div>
+          <div class="search-wrap">
+            <span>⌕</span>
+            <input id="courseSearch" type="search" placeholder="কোর্স খুঁজুন..." aria-label="কোর্স খুঁজুন">
+          </div>
+        </div>
+
+        <div class="course-tabs" role="tablist" aria-label="কোর্স ফিল্টার">
+          <button class="tab active" type="button" data-filter="all">সব কোর্স</button>
+          <button class="tab" type="button" data-filter="first">১ম পত্র</button>
+          <button class="tab" type="button" data-filter="second">২য় পত্র</button>
+        </div>
+
+        <div class="course-grid" id="courseGrid">
+          <article class="course-card" data-category="first" data-title="ইংরেজি প্রথম পত্র prose poetry">
+            <div class="course-cover cover-first">
+              <div class="cover-label">ENGLISH</div>
+              <div class="book-art">Aa</div>
+              <span class="cover-badge">১ম পত্র</span>
+            </div>
+            <div class="course-body">
+              <span class="status"><i></i> ১২টি লেকচার</span>
+              <h3>ইংরেজি প্রথম পত্র</h3>
+              <p>Seen, Unseen, Reading & Writing</p>
+              <div class="course-footer">
+                <div class="instructor"><span>SR</span><small>Instructor<br><strong>Syed Rafi</strong></small></div>
+                <button class="arrow" type="button" aria-label="কোর্স খুলুন">→</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="second" data-title="ইংরেজি দ্বিতীয় পত্র grammar vocabulary">
+            <div class="course-cover cover-second">
+              <div class="cover-label">GRAMMAR</div>
+              <div class="grammar-art"><span>V</span><span>+</span><span>A</span></div>
+              <span class="cover-badge">২য় পত্র</span>
+            </div>
+            <div class="course-body">
+              <span class="status"><i></i> ২৪টি লেকচার</span>
+              <h3>ইংরেজি দ্বিতীয় পত্র</h3>
+              <p>Grammar, Vocabulary & Composition</p>
+              <div class="course-footer">
+                <div class="instructor"><span>NK</span><small>Instructor<br><strong>Nusrat Karim</strong></small></div>
+                <button class="arrow" type="button" aria-label="কোর্স খুলুন">→</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="second" data-title="এইচএসসি মডেল টেস্ট শেষ মুহূর্ত পরীক্ষা">
+            <div class="course-cover cover-test">
+              <div class="cover-label">MODEL TEST</div>
+              <div class="test-art"><span>100</span><b>MARKS</b></div>
+              <span class="cover-badge">বোর্ড প্রশ্ন</span>
+            </div>
+            <div class="course-body">
+              <span class="status"><i></i> ৮টি পরীক্ষা</span>
+              <h3>HSC Model Test</h3>
+              <p>Exam-focused practice & solutions</p>
+              <div class="course-footer">
+                <div class="instructor"><span>ML</span><small>Team<br><strong>Master Lecture</strong></small></div>
+                <button class="arrow" type="button" aria-label="কোর্স খুলুন">→</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick" id="resources">
+      <div class="container quick-grid">
+        <a href="#" class="quick-item"><span class="quick-icon blue">▤</span><div><strong>Lecture Notes</strong><small>PDF ও সাজেশন</small></div><b>→</b></a>
+        <a href="#" class="quick-item"><span class="quick-icon gold">✓</span><div><strong>Practice Zone</strong><small>Daily practice</small></div><b>→</b></a>
+        <a href="#" class="quick-item" id="live"><span class="quick-icon coral">●</span><div><strong>Live Classes</strong><small>লাইভ সেশন দেখুন</small></div><b>→</b></a>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="demoModal" aria-hidden="true" role="dialog" aria-label="ডেমো লেকচার">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="বন্ধ করুন">×</button>
+      <div class="demo-screen">
+        <span class="demo-play">▶</span>
+        <p>Demo Lecture</p>
+      </div>
+      <h3>Right Forms of Verbs</h3>
+      <p>ইংরেজি দ্বিতীয় পত্রের গুরুত্বপূর্ণ গ্রামার লেকচার</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

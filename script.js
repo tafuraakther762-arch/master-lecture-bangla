@@ -40,3 +40,9 @@ backdrop.addEventListener("click", () => setModal(false));
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") setModal(false);
 });
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  });
+}
